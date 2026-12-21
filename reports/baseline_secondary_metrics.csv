@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1-score,Inference Latency (ms/image)
+baseline,0.953760162601626,0.9539458106287733,0.953760162601626,0.9537214105906746,5.45

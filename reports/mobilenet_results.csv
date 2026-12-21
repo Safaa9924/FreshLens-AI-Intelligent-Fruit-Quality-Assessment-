@@ -1,0 +1,2 @@
+Run,Model,Optimizer,Learning Rate,Batch Size,Epochs Trained,Accuracy,Precision,Recall,F1-score,Model Size (MB),Inference Latency (ms/image)
+mobilenet,mobilenet,adam,0.001,32,14,0.9908536585365854,0.9909030221435773,0.9908536585365854,0.990848772571224,9.27,11.25

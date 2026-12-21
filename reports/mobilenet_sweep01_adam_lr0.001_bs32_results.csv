@@ -1,0 +1,2 @@
+Run,Model,Optimizer,Learning Rate,Batch Size,Epochs Trained,Accuracy,Precision,Recall,F1-score,Model Size (MB),Inference Latency (ms/image)
+mobilenet_sweep01_adam_lr0.001_bs32,mobilenet,adam,0.001,32,5,0.9817073170731707,0.9818171436780239,0.9817073170731707,0.9817292172366701,9.27,10.52

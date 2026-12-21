@@ -1,0 +1,2 @@
+Run,Model,Optimizer,Learning Rate,Batch Size,Epochs Trained,Accuracy,Precision,Recall,F1-score,Model Size (MB),Inference Latency (ms/image)
+mobilenet_sweep05_rmsprop_lr0.0001_bs32,mobilenet,rmsprop,0.0001,32,5,0.9451219512195121,0.9448840581727496,0.9451219512195121,0.9449734041967935,9.24,10.45

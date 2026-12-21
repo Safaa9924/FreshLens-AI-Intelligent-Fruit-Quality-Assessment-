@@ -1,0 +1,12 @@
+               precision    recall  f1-score   support
+
+ Fresh_Banana       0.96      0.99      0.98       299
+Rotten_Banana       0.98      0.97      0.98       420
+  Fresh_Mango       0.96      0.97      0.96       272
+ Rotten_Mango       0.97      0.93      0.95       337
+ Fresh_Orange       0.93      0.92      0.93       312
+Rotten_Orange       0.92      0.94      0.93       328
+
+     accuracy                           0.95      1968
+    macro avg       0.95      0.95      0.95      1968
+ weighted avg       0.95      0.95      0.95      1968

@@ -1,0 +1,2 @@
+Run,Model,Optimizer,Learning Rate,Batch Size,Epochs Trained,Accuracy,Precision,Recall,F1-score,Model Size (MB),Inference Latency (ms/image)
+mobilenet_sweep06_sgd_lr0.01_bs32,mobilenet,sgd,0.01,32,5,0.9705284552845529,0.9710657934904228,0.9705284552845529,0.9705941508331789,9.21,10.95
