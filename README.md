@@ -170,7 +170,7 @@ At **~11 ms per image** and **9.27 MB**, the model is light enough for an edge d
 
 ## 👩‍💻 Team
 
-Haidy · Safaa · Samah · Shahinaz · Sally
+Haidy · Safaa · Samah · Shahinaz · Sally- samar
 
 ---
 
